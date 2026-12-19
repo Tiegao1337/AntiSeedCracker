@@ -97,8 +97,21 @@ SeedCrackerX 一类工具的破解路径是：收集已暴露的**结构位置**
 
 ### 对照 OpenSeed / SeedCrackerX 的全部破解模块
 
-[OpenSeed](https://github.com/wsryyds/OpenOpenSeed) 是 SeedCrackerX 的国内衍生版（开源客户端模组），
-支持 Fabric/Forge/NeoForge 1.21.1~26.3。逐模块对照：
+[OpenSeed](https://github.com/wsryyds/OpenOpenSeed) 是一个**付费闭源的圈钱种子破解模组**——把开源社区的
+成果打包加密后售卖。其发布包已被**完全反编译/破解**，并以 OpenOpenSeed 之名公开还原
+（Fabric/Forge/NeoForge 1.21.1~26.3，共 47 个构建目标）。反编译源码清楚地显示它直接使用了以下开源项目：
+
+| 来源项目 | 许可证 | 在 OpenSeed 中的用途 |
+|----------|--------|----------------------|
+| [SeedCrackerX](https://github.com/19MisterX98/SeedcrackerX)（19MisterX98 对 KaptainWutax SeedCracker 的 fork） | MIT | **全部核心破解代码**。包名 `kaptainwutax.seedcrackerX` 原样保留，`fabric.mod.json` 的作者栏仍署名 KaptainWutax / 19MisterX98，issue 地址仍指向 SeedcrackerX 上游 |
+| KaptainWutax 的 mc_* 种子破解库（mc_seed / mc_math / mc_noise / mc_feature / mc_biome / mc_terrain / mc_reversal / mc_core）与 Latticg | MIT | 以嵌套 jar 形式直接打包进 `META-INF/jars/`，提供 LCG 反推、格攻击等数学核心 |
+| [Cloth Config](https://github.com/shedaniel/cloth-config)（shedaniel） | Apache-2.0 | 配置界面；cloth-config jar 直接内置且列为硬依赖 |
+| [Baritone](https://github.com/cabaletta/baritone) | LGPL-3.0 | 自动挖矿寻路（`BaritoneBridge` 直接调用 `BaritoneAPI`） |
+| [ModMenu](https://github.com/TerraformersMC/ModMenu) | Apache-2.0 | 模组菜单 / 配置入口集成 |
+| [Fabric API](https://github.com/FabricMC/fabric) | Apache-2.0 | 命令、渲染、事件等基础模块 |
+
+OpenSeed 作者在这些开源代码之上添加了自动挖矿、矿物透视、导航、飞行、Buff、种子数据库等付费功能。
+换言之，所谓"付费破解神器"的核心破解能力**全部来自上述开源项目**。逐模块对照本插件的防护：
 
 | 破解模块 | 原理 | agent 模式下 |
 |----------|------|--------------|

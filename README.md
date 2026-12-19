@@ -109,8 +109,23 @@ theoretically reversible) — make sure agent mode is active (`/antisecracker st
 
 ### Every OpenSeed / SeedCrackerX cracking module, checked
 
-[OpenSeed](https://github.com/wsryyds/OpenOpenSeed) is an open-sourced SeedCrackerX-derivative client
-mod for Fabric/Forge/NeoForge 1.21.1–26.3. Module by module:
+[OpenSeed](https://github.com/wsryyds/OpenOpenSeed) is a **paid, closed-source cash-grab seed-cracking
+mod** — open-source community work repackaged, encrypted and sold. Its release package has been
+**fully decompiled / cracked** and republished as OpenOpenSeed (Fabric/Forge/NeoForge 1.21.1–26.3,
+47 build targets). The decompiled sources show exactly which open-source projects it uses:
+
+| Upstream project | License | How OpenSeed uses it |
+|------------------|---------|----------------------|
+| [SeedCrackerX](https://github.com/19MisterX98/SeedcrackerX) (19MisterX98's fork of KaptainWutax's SeedCracker) | MIT | **The entire cracking core.** The package `kaptainwutax.seedcrackerX` is kept verbatim; `fabric.mod.json` still credits KaptainWutax / 19MisterX98 as authors and points at SeedcrackerX's issue tracker |
+| KaptainWutax's mc_* seed-cracking libraries (mc_seed / mc_math / mc_noise / mc_feature / mc_biome / mc_terrain / mc_reversal / mc_core) and Latticg | MIT | Bundled verbatim as nested jars in `META-INF/jars/` — the LCG-reversal / lattice-attack math core |
+| [Cloth Config](https://github.com/shedaniel/cloth-config) (shedaniel) | Apache-2.0 | Config UI; the cloth-config jar is bundled inside and declared as a hard dependency |
+| [Baritone](https://github.com/cabaletta/baritone) | LGPL-3.0 | Auto-mining pathfinding (`BaritoneBridge` calls `BaritoneAPI` directly) |
+| [ModMenu](https://github.com/TerraformersMC/ModMenu) | Apache-2.0 | Mod menu / config entry integration |
+| [Fabric API](https://github.com/FabricMC/fabric) | Apache-2.0 | Command, rendering and event modules |
+
+On top of that code, OpenSeed's author added paid extras: auto-mining, ore x-ray, guidance, fly, buffs
+and a seed database. In other words, the cracking power of this "paid miracle tool" comes **entirely
+from the open-source projects above**. Module by module against this plugin's protection:
 
 | Cracking module | Principle | Under agent mode |
 |-----------------|-----------|------------------|
