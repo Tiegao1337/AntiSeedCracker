@@ -125,7 +125,14 @@ mod** — open-source community work repackaged, encrypted and sold. Its release
 
 On top of that code, OpenSeed's author added paid extras: auto-mining, ore x-ray, guidance, fly, buffs
 and a seed database. In other words, the cracking power of this "paid miracle tool" comes **entirely
-from the open-source projects above**. Module by module against this plugin's protection:
+from the open-source projects above**.
+
+As for these add-on features, **this plugin's author suspects they are AI-generated or further copied
+(unverified)**: the decompiled code carries no comments, swallows exceptions in empty catch blocks, and
+is full of repetitive branches — while its core cracking capability is confirmed to come entirely from
+the open-source projects listed above.
+
+Module by module against this plugin's protection:
 
 | Cracking module | Principle | Under agent mode |
 |-----------------|-----------|------------------|
