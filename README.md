@@ -107,10 +107,10 @@ can read `level.dat` / `seeds.yml` directly or has `/seed` permission, that is a
 problem no seed scheme can defend against. The swap fallback is weaker (its derived 64-bit seed is
 theoretically reversible) — make sure agent mode is active (`/antisecracker status`).
 
-### Every OpenOpenSeed / SeedCrackerX cracking module, checked
+### Every OpenSeed / SeedCrackerX cracking module, checked
 
-[OpenOpenSeed](https://github.com/wsryyds/OpenOpenSeed) is the open-sourced OpenSeed client mod
-(a Chinese SeedCrackerX derivative) for Fabric/Forge/NeoForge 1.21.1–26.3. Module by module:
+[OpenSeed](https://github.com/wsryyds/OpenOpenSeed) is an open-sourced SeedCrackerX-derivative client
+mod for Fabric/Forge/NeoForge 1.21.1–26.3. Module by module:
 
 | Cracking module | Principle | Under agent mode |
 |-----------------|-----------|------------------|

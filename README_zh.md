@@ -95,10 +95,10 @@ SeedCrackerX 一类工具的破解路径是：收集已暴露的**结构位置**
 任何种子方案都无法防御。swap 降级模式强度较弱（派生 64 位种子理论上可被反推），
 请尽量保证 agent 模式生效（`/antisecracker status` 查看）。
 
-### 对照 OpenOpenSeed / SeedCrackerX 的全部破解模块
+### 对照 OpenSeed / SeedCrackerX 的全部破解模块
 
-[OpenOpenSeed](https://github.com/wsryyds/OpenOpenSeed) 是 OpenSeed（SeedCrackerX 的国内衍生版）
-的开源客户端模组，支持 Fabric/Forge/NeoForge 1.21.1~26.3。逐模块对照：
+[OpenSeed](https://github.com/wsryyds/OpenOpenSeed) 是 SeedCrackerX 的国内衍生版（开源客户端模组），
+支持 Fabric/Forge/NeoForge 1.21.1~26.3。逐模块对照：
 
 | 破解模块 | 原理 | agent 模式下 |
 |----------|------|--------------|
