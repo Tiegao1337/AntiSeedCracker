@@ -1,0 +1,26 @@
+name: AntiSeedCracker
+version: '1.0.0'
+main: com.tiegao1337.antisecracker.AntiSeedCrackerPlugin
+api-version: '1.21'
+author: Tiegao1337
+description: 安全种子 - 矿物与结构使用 1024 位种子生成, 防止种子破解 (Leaf secure-seed 的 Paper 插件实现)
+website: https://github.com/Winds-Studio/Leaf
+folia-supported: false
+
+libraries:
+  - net.bytebuddy:byte-buddy:1.18.17
+  - net.bytebuddy:byte-buddy-agent:1.18.17
+
+commands:
+  antisecracker:
+    description: AntiSeedCracker 安全种子管理命令
+    usage: /antisecracker help
+    aliases: [asc, noseedcracker]
+
+permissions:
+  antisecracker.admin:
+    description: 允许管理 AntiSeedCracker (查看状态/重载配置/查看原始种子)
+    default: op
+  antisecracker.secret:
+    description: 允许查看 1024 位特征种子 (泄露后保护失效, 谨慎授权)
+    default: op

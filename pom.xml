@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>com.tiegao1337</groupId>
+    <artifactId>antisecracker</artifactId>
+    <version>1.0.0</version>
+    <packaging>jar</packaging>
+
+    <name>AntiSeedCracker</name>
+    <description>Leaf 风格的安全种子(1024-bit)反种子破解 Paper 插件</description>
+
+    <properties>
+        <maven.compiler.release>21</maven.compiler.release>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+        <bytebuddy.version>1.18.17</bytebuddy.version>
+    </properties>
+
+    <repositories>
+        <repository>
+            <id>papermc</id>
+            <url>https://repo.papermc.io/repository/maven-public/</url>
+        </repository>
+    </repositories>
+
+    <dependencies>
+        <!-- 只依赖 Bukkit/Paper 公共 API, NMS 全部走反射/运行时注入, 以兼容 1.21 ~ 26.x -->
+        <dependency>
+            <groupId>io.papermc.paper</groupId>
+            <artifactId>paper-api</artifactId>
+            <version>1.21.4-R0.1-SNAPSHOT</version>
+            <scope>provided</scope>
+        </dependency>
+        <!-- Mojang 映射服务端类 (仅编译桥接类签名用; 由首次启动 Paper 生成后提取到 libs/) -->
+        <dependency>
+            <groupId>io.papermc.paper</groupId>
+            <artifactId>paper-server-mojang-mapped</artifactId>
+            <version>1.21.4</version>
+            <scope>system</scope>
+            <systemPath>${project.basedir}/libs/paper-1.21.4-server.jar</systemPath>
+        </dependency>
+        <!-- 运行时字节码增强(等价于 Leaf/Matter 的 mixin 注入) -->
+        <dependency>
+            <groupId>net.bytebuddy</groupId>
+            <artifactId>byte-buddy</artifactId>
+            <version>${bytebuddy.version}</version>
+        </dependency>
+        <dependency>
+            <groupId>net.bytebuddy</groupId>
+            <artifactId>byte-buddy-agent</artifactId>
+            <version>${bytebuddy.version}</version>
+        </dependency>
+    </dependencies>
+
+    <build>
+        <finalName>AntiSeedCracker-${project.version}</finalName>
+        <plugins>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-compiler-plugin</artifactId>
+                <version>3.13.0</version>
+            </plugin>
+        </plugins>
+    </build>
+</project>
